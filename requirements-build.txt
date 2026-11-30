@@ -1,0 +1,3 @@
+# Build-time dependencies for the SCANIX terminal build (artifact: scanix.exe)
+-r requirements.txt
+pyinstaller>=6.3.0

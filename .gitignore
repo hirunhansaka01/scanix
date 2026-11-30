@@ -1,0 +1,18 @@
+reports/
+__pycache__/
+*.pyc
+wordlists/*.txt
+!wordlists/.gitkeep
+tools/tor/
+!tools/tor/.gitkeep
+build/
+dist/
+*.spec.bak
+npm/vendor/scanix.exe
+npm/*.tgz
+npm/node_modules/
+
+# Archived GUI experiment; the supported product is terminal-only.
+ui/
+ui_source/
+APP_OVERVIEW.txt

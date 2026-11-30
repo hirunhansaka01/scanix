@@ -1,0 +1,45 @@
+{
+  "name": "scanix",
+  "version": "1.5.0",
+  "description": "SCANIX - authorized website security assessment from the terminal. Made by Hirun Hansaka | INK Studio.",
+  "author": "Hirun Hansaka | INK Studio",
+  "contributors": [
+    {
+      "name": "INK Studio"
+    }
+  ],
+  "license": "UNLICENSED",
+  "private": false,
+  "os": [
+    "win32"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "scanix": "bin/scanix.js"
+  },
+  "files": [
+    "bin",
+    "vendor",
+    "README.md"
+  ],
+  "scripts": {
+    "prepack": "node scripts/prepare.js"
+  },
+  "keywords": [
+    "scanix",
+    "security",
+    "scanner",
+    "website",
+    "cli",
+    "pentest",
+    "appsec",
+    "security-tools",
+    "arsenal",
+    "ink-studio"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
