@@ -10,6 +10,15 @@
   ],
   "license": "UNLICENSED",
   "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hirunhansaka01/scanix.git",
+    "directory": "npm"
+  },
+  "homepage": "https://github.com/hirunhansaka01/scanix#readme",
+  "bugs": {
+    "url": "https://github.com/hirunhansaka01/scanix/issues"
+  },
   "os": [
     "win32"
   ],

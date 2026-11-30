@@ -371,9 +371,10 @@ npm login
 powershell -ExecutionPolicy Bypass -File publish_npm.ps1
 ```
 
-To publish from GitHub instead, add an npm automation token as the repository
-secret `NPM_TOKEN`, then run the **Publish npm package** workflow. It rebuilds
-the Windows executable before publishing.
+To publish from GitHub instead, run the **Publish npm package** workflow. It
+rebuilds the Windows executable before publishing. It uses the repository
+secret `NPM_TOKEN` when present, or npm trusted publishing (OIDC) when that is
+configured for this repo and workflow.
 
 For a local install without publishing:
 
